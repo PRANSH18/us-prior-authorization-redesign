@@ -42,6 +42,7 @@ Compliance and provider experience are the reason to act. The saving makes the p
 
 | File | What it is |
 |---|---|
+| [Executive summary (PDF)](Prior_Authorization_Executive_Summary.pdf) | Five-slide executive cut: the answer, why now, where the time goes, the redesign, and the business case with the decision needed |
 | [Deck (PDF)](Prior_Authorization_Redesign_Deck.pdf) | 13 slides: answer, three moves, why now, industry scan, current and future process maps, elimination rule, AI design, business case, governance, 90-day pilot and sources |
 | [Deck (PowerPoint)](Prior_Authorization_Redesign_Deck.pptx) | Editable version of the deck |
 | [Business case model (Excel)](Prior_Authorization_Business_Case_Model.xlsx) | Inputs, service portfolio, cost model, provider view, compliance clocks, safety check, sensitivity, low/base/high scenarios and industry benchmarks |
